@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import fitz; doc = fitz.open\\('บทที่ 18 ระบบประสาทและอวัยวะรับความรู้สึก.pdf_compressed.pdf'\\); print\\(f'Pages: {len\\(doc\\)}'\\); [print\\(f'--- Page {i+1} ---\\\\n{doc[i].get_text\\(\\)}'\\) for i in range\\(min\\(5, len\\(doc\\)\\)\\)]\")",
+      "Bash(python -c \"import pdfplumber; pdf = pdfplumber.open\\('บทที่ 18 ระบบประสาทและอวัยวะรับความรู้สึก.pdf_compressed.pdf'\\); [print\\(f'--- Page {i+1} ---\\\\n{p.extract_text\\(\\)}'\\) for i,p in enumerate\\(pdf.pages[:5]\\)]\")",
+      "Bash(python -c \"import pypdf; pdf = pypdf.PdfReader\\(r'C:\\\\Users\\\\User\\\\Desktop\\\\New folder \\(2\\)\\\\บทที่ 18 ระบบประสาทและอวัยวะรับความรู้สึก.pdf_compressed.pdf'\\); print\\(len\\(pdf.pages\\)\\); [print\\(f'--- Page {i+1} ---\\\\n{pdf.pages[i].extract_text\\(\\)}'\\) for i in range\\(min\\(5,len\\(pdf.pages\\)\\)\\)]\")",
+      "Bash(pip install *)",
+      "Bash(python -c ' *)",
+      "Bash(python *)"
+    ]
+  }
+}
